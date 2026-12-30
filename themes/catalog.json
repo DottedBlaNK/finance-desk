@@ -1,0 +1,787 @@
+{
+ "note": "Plain facts for the setup quiz and the theme scout. Tickers are well-known examples to study, not recommendations. Add your own themes in themes/custom.json (same fields).",
+ "themes": [
+  {
+   "id": "ai-chips",
+   "name": "AI & chips",
+   "what": "Companies that design and make computer chips, and the machines that build them. AI data centers are the biggest source of new demand.",
+   "moves": [
+    "Spending plans of the big cloud companies",
+    "Export rules on advanced chips, mainly to China",
+    "New chip launches and factory capacity"
+   ],
+   "risks": [
+    "Boom and bust: chip demand has always come in cycles",
+    "A few customers make up much of the sales",
+    "Heavy reliance on factories in Taiwan"
+   ],
+   "etfs": [
+    "SMH",
+    "SOXX"
+   ],
+   "examples": [
+    {
+     "ticker": "NVDA",
+     "bucket": "large",
+     "what": "AI chips"
+    },
+    {
+     "ticker": "AVGO",
+     "bucket": "large",
+     "what": "networking and custom chips"
+    },
+    {
+     "ticker": "AMD",
+     "bucket": "large",
+     "what": "processors and AI chips"
+    },
+    {
+     "ticker": "TSM",
+     "bucket": "large",
+     "what": "makes chips for most designers"
+    },
+    {
+     "ticker": "ASML",
+     "bucket": "large",
+     "what": "chip-making machines"
+    },
+    {
+     "ticker": "MU",
+     "bucket": "large",
+     "what": "memory chips"
+    }
+   ],
+   "scout_questions": [
+    "Did a big cloud company change its spending plan?",
+    "Any new export rule or licence decision?",
+    "What did chip makers say about orders and inventory?"
+   ],
+   "history": "much bumpier than the S&P 500. In the five years to Dec 2026, SMH fell as much as 45% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "software",
+   "name": "Cloud & software",
+   "what": "Companies that rent out computing power or sell software by subscription.",
+   "moves": [
+    "Growth in cloud and subscription revenue",
+    "Interest rates: much of the value is in future profits",
+    "Whether AI adds sales or replaces products"
+   ],
+   "risks": [
+    "High prices leave little room for a bad quarter",
+    "AI tools may undercut older software",
+    "Paying staff in shares dilutes owners"
+   ],
+   "etfs": [
+    "IGV",
+    "SKYY"
+   ],
+   "examples": [
+    {
+     "ticker": "MSFT",
+     "bucket": "large",
+     "what": "cloud, Office, Windows"
+    },
+    {
+     "ticker": "AMZN",
+     "bucket": "large",
+     "what": "cloud and online shopping"
+    },
+    {
+     "ticker": "GOOGL",
+     "bucket": "large",
+     "what": "search, ads, cloud"
+    },
+    {
+     "ticker": "CRM",
+     "bucket": "large",
+     "what": "sales software"
+    },
+    {
+     "ticker": "NOW",
+     "bucket": "large",
+     "what": "workflow software"
+    },
+    {
+     "ticker": "PLTR",
+     "bucket": "large",
+     "what": "data software for governments and companies"
+    }
+   ],
+   "scout_questions": [
+    "Did cloud growth speed up or slow down?",
+    "Any large outage, breach or contract loss?",
+    "What did customers say about software budgets?"
+   ],
+   "history": "bumpier than the S&P 500. In the five years to Dec 2026, IGV fell as much as 40% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "cybersecurity",
+   "name": "Cybersecurity",
+   "what": "Companies that protect networks, devices and accounts from attacks.",
+   "moves": [
+    "Large breaches in the news",
+    "New security rules for companies",
+    "Customers moving to one supplier for everything"
+   ],
+   "risks": [
+    "Crowded field with fast-changing winners",
+    "Often priced for strong growth",
+    "One serious product failure can cost trust"
+   ],
+   "etfs": [
+    "CIBR",
+    "HACK"
+   ],
+   "examples": [
+    {
+     "ticker": "CRWD",
+     "bucket": "large",
+     "what": "device protection"
+    },
+    {
+     "ticker": "PANW",
+     "bucket": "large",
+     "what": "network security"
+    },
+    {
+     "ticker": "FTNT",
+     "bucket": "large",
+     "what": "firewalls"
+    },
+    {
+     "ticker": "ZS",
+     "bucket": "large",
+     "what": "secure cloud access"
+    }
+   ],
+   "scout_questions": [
+    "Was there a major breach, and whose product was involved?",
+    "Did billings or renewals change?",
+    "Any new security rule or government contract?"
+   ],
+   "history": "bumpier than the S&P 500. In the five years to Dec 2026, CIBR fell as much as 32% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "defense",
+   "name": "Defense & drones",
+   "what": "Makers of aircraft, missiles, ships, drones and military software. Governments are the main customers.",
+   "moves": [
+    "Defense budgets and funding deadlines",
+    "Wars and alliances",
+    "Contract awards and delivery problems"
+   ],
+   "risks": [
+    "Depends on politics",
+    "Fixed-price contracts can lose money",
+    "Small drone makers often sell new shares to raise cash"
+   ],
+   "etfs": [
+    "ITA",
+    "XAR"
+   ],
+   "examples": [
+    {
+     "ticker": "LMT",
+     "bucket": "large",
+     "what": "fighter jets and missiles"
+    },
+    {
+     "ticker": "RTX",
+     "bucket": "large",
+     "what": "engines and missiles"
+    },
+    {
+     "ticker": "NOC",
+     "bucket": "large",
+     "what": "bombers and space systems"
+    },
+    {
+     "ticker": "KTOS",
+     "bucket": "small",
+     "what": "drones and targets"
+    },
+    {
+     "ticker": "AVAV",
+     "bucket": "small",
+     "what": "small drones"
+    }
+   ],
+   "scout_questions": [
+    "Any new contract, with its dollar value?",
+    "What is happening with the defense budget?",
+    "Did a small company announce a share sale?"
+   ],
+   "history": "bumpier than the S&P 500. In the five years to Dec 2026, ITA fell as much as 22% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "space",
+   "name": "Space",
+   "what": "Rocket launches, satellites and the services that run on them.",
+   "moves": [
+    "Launch successes and failures",
+    "Government and military contracts",
+    "Radio spectrum and launch licences"
+   ],
+   "risks": [
+    "Many companies lose money for years",
+    "One failed launch can move a stock sharply",
+    "New share sales are common"
+   ],
+   "etfs": [
+    "UFO",
+    "ARKX"
+   ],
+   "examples": [
+    {
+     "ticker": "RKLB",
+     "bucket": "small",
+     "what": "small rockets and spacecraft"
+    },
+    {
+     "ticker": "ASTS",
+     "bucket": "small",
+     "what": "phone service from satellites"
+    },
+    {
+     "ticker": "PL",
+     "bucket": "small",
+     "what": "satellite photos of Earth"
+    },
+    {
+     "ticker": "LUNR",
+     "bucket": "small",
+     "what": "moon landers"
+    }
+   ],
+   "scout_questions": [
+    "Which launches happened, slipped or failed?",
+    "Any licence or spectrum decision?",
+    "How many months of cash do the small names have?"
+   ],
+   "history": "much bumpier than the S&P 500. In the five years to Dec 2026, UFO fell as much as 47% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "nuclear",
+   "name": "Nuclear & uranium",
+   "what": "Reactor owners, reactor builders, uranium miners and fuel makers.",
+   "moves": [
+    "Power demand from data centers",
+    "Uranium prices",
+    "Reactor approvals and government support"
+   ],
+   "risks": [
+    "Projects take many years and often run over budget",
+    "Several reactor start-ups have little or no revenue",
+    "An accident anywhere hits the whole group"
+   ],
+   "etfs": [
+    "URA",
+    "NLR"
+   ],
+   "examples": [
+    {
+     "ticker": "CEG",
+     "bucket": "large",
+     "what": "largest US reactor owner"
+    },
+    {
+     "ticker": "CCJ",
+     "bucket": "large",
+     "what": "uranium miner"
+    },
+    {
+     "ticker": "BWXT",
+     "bucket": "large",
+     "what": "navy reactors and parts"
+    },
+    {
+     "ticker": "LEU",
+     "bucket": "small",
+     "what": "enriched uranium fuel"
+    },
+    {
+     "ticker": "OKLO",
+     "bucket": "small",
+     "what": "reactor start-up"
+    }
+   ],
+   "scout_questions": [
+    "Any reactor approval, delay or power deal?",
+    "What did uranium prices do?",
+    "Is there new government money or a new rule?"
+   ],
+   "history": "much bumpier than the S&P 500. In the five years to Dec 2026, URA fell as much as 57% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "oil-gas",
+   "name": "Oil & gas",
+   "what": "Companies that find, move and refine oil and natural gas.",
+   "moves": [
+    "Oil and gas prices",
+    "OPEC output decisions",
+    "Wars and shipping disruptions"
+   ],
+   "risks": [
+    "Profits rise and fall with a price nobody controls",
+    "Long-term shift to other energy",
+    "Dividends can be cut when prices fall"
+   ],
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "examples": [
+    {
+     "ticker": "XOM",
+     "bucket": "large",
+     "what": "global oil company"
+    },
+    {
+     "ticker": "CVX",
+     "bucket": "large",
+     "what": "global oil company"
+    },
+    {
+     "ticker": "COP",
+     "bucket": "large",
+     "what": "oil and gas producer"
+    },
+    {
+     "ticker": "SLB",
+     "bucket": "large",
+     "what": "oilfield services"
+    }
+   ],
+   "scout_questions": [
+    "What moved oil and gas prices?",
+    "Any OPEC decision or supply disruption?",
+    "Did companies change drilling or buyback plans?"
+   ],
+   "history": "bumpier than the S&P 500. In the five years to Dec 2026, XLE fell as much as 27% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "clean-energy",
+   "name": "Clean energy & the grid",
+   "what": "Solar, wind, batteries, and the equipment that upgrades the electric grid.",
+   "moves": [
+    "Tax credits and tariffs",
+    "Interest rates: projects run on borrowed money",
+    "Growth in electricity demand"
+   ],
+   "risks": [
+    "Government support can be withdrawn",
+    "Strong price competition from China",
+    "High debt at many developers"
+   ],
+   "etfs": [
+    "ICLN",
+    "GRID"
+   ],
+   "examples": [
+    {
+     "ticker": "NEE",
+     "bucket": "large",
+     "what": "utility and wind and solar owner"
+    },
+    {
+     "ticker": "GEV",
+     "bucket": "large",
+     "what": "turbines and grid equipment"
+    },
+    {
+     "ticker": "ETN",
+     "bucket": "large",
+     "what": "electrical equipment"
+    },
+    {
+     "ticker": "FSLR",
+     "bucket": "large",
+     "what": "solar panels"
+    }
+   ],
+   "scout_questions": [
+    "Any change to tax credits or tariffs?",
+    "Are grid equipment orders growing?",
+    "Did a project get cancelled or delayed?"
+   ],
+   "history": "bumpier than the S&P 500. In the five years to Dec 2026, ICLN fell as much as 55% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "materials",
+   "name": "Critical materials",
+   "what": "Miners of copper, lithium, rare earths and other metals used in electronics, batteries and weapons.",
+   "moves": [
+    "Metal prices",
+    "Export limits, especially from China",
+    "Government deals and price floors"
+   ],
+   "risks": [
+    "Prices can halve when supply catches up",
+    "Mines take many years to open",
+    "Heavy exposure to US-China policy"
+   ],
+   "etfs": [
+    "REMX",
+    "COPX"
+   ],
+   "examples": [
+    {
+     "ticker": "FCX",
+     "bucket": "large",
+     "what": "copper miner"
+    },
+    {
+     "ticker": "ALB",
+     "bucket": "large",
+     "what": "lithium producer"
+    },
+    {
+     "ticker": "MP",
+     "bucket": "small",
+     "what": "US rare earths and magnets"
+    },
+    {
+     "ticker": "TECK",
+     "bucket": "large",
+     "what": "copper and zinc miner"
+    }
+   ],
+   "scout_questions": [
+    "Any new export limit or trade truce?",
+    "What did copper, lithium and rare-earth prices do?",
+    "Any government contract or stake?"
+   ],
+   "history": "much bumpier than the S&P 500. In the five years to Dec 2026, REMX fell as much as 74% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "gold",
+   "name": "Gold & precious metals",
+   "what": "Gold and silver themselves, and the companies that mine them.",
+   "moves": [
+    "Interest rates after inflation",
+    "Fear and crises",
+    "Central banks buying gold"
+   ],
+   "risks": [
+    "Gold pays no income",
+    "Miners swing more than the metal",
+    "Long flat stretches are normal"
+   ],
+   "etfs": [
+    "GLD",
+    "GDX"
+   ],
+   "examples": [
+    {
+     "ticker": "NEM",
+     "bucket": "large",
+     "what": "gold miner"
+    },
+    {
+     "ticker": "AEM",
+     "bucket": "large",
+     "what": "gold miner"
+    },
+    {
+     "ticker": "WPM",
+     "bucket": "large",
+     "what": "buys future metal output"
+    }
+   ],
+   "scout_questions": [
+    "What did real interest rates and the dollar do?",
+    "Are central banks buying or selling?",
+    "Did a miner report a cost or safety problem?"
+   ],
+   "history": "about as bumpy as the S&P 500. In the five years to Dec 2026, GLD fell as much as 35% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "healthcare",
+   "name": "Healthcare & biotech",
+   "what": "Drug makers, medical devices, insurers, and small biotech companies testing new medicines.",
+   "moves": [
+    "Drug trial results and FDA decisions",
+    "Drug-price rules",
+    "Patents running out"
+   ],
+   "risks": [
+    "One failed trial can wipe out most of a small biotech",
+    "Politics around prices and insurance",
+    "Results are hard to judge without expertise"
+   ],
+   "etfs": [
+    "XLV",
+    "XBI"
+   ],
+   "examples": [
+    {
+     "ticker": "LLY",
+     "bucket": "large",
+     "what": "medicines, including weight loss"
+    },
+    {
+     "ticker": "JNJ",
+     "bucket": "large",
+     "what": "medicines and devices"
+    },
+    {
+     "ticker": "ISRG",
+     "bucket": "large",
+     "what": "surgical robots"
+    },
+    {
+     "ticker": "VRTX",
+     "bucket": "large",
+     "what": "cystic fibrosis and other drugs"
+    },
+    {
+     "ticker": "UNH",
+     "bucket": "large",
+     "what": "health insurance"
+    }
+   ],
+   "scout_questions": [
+    "Which trial results or FDA decisions came out?",
+    "Any drug-price or insurance rule change?",
+    "Any patent ruling or large buyout?"
+   ],
+   "history": "about as bumpy as the S&P 500. In the five years to Dec 2026, XLV fell as much as 18% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "financials",
+   "name": "Banks & payments",
+   "what": "Banks, card networks, insurers and investment firms.",
+   "moves": [
+    "Interest rates",
+    "How many borrowers fall behind",
+    "Bank rules"
+   ],
+   "risks": [
+    "Recessions raise loan losses",
+    "Confidence can vanish quickly, as in 2008 and 2023",
+    "Hard to see every risk from outside"
+   ],
+   "etfs": [
+    "XLF",
+    "KRE"
+   ],
+   "examples": [
+    {
+     "ticker": "JPM",
+     "bucket": "large",
+     "what": "largest US bank"
+    },
+    {
+     "ticker": "V",
+     "bucket": "large",
+     "what": "card network"
+    },
+    {
+     "ticker": "MA",
+     "bucket": "large",
+     "what": "card network"
+    },
+    {
+     "ticker": "GS",
+     "bucket": "large",
+     "what": "investment bank"
+    }
+   ],
+   "scout_questions": [
+    "Are late payments and loan losses rising?",
+    "What did the central bank signal?",
+    "Any bank stress or rule change?"
+   ],
+   "history": "about as bumpy as the S&P 500. In the five years to Dec 2026, XLF fell as much as 27% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "consumer",
+   "name": "Shopping & household brands",
+   "what": "Stores, food, drinks and everyday brands.",
+   "moves": [
+    "Jobs and wages",
+    "Inflation and fuel prices",
+    "Tariffs on imported goods"
+   ],
+   "risks": [
+    "Thin profit margins in retail",
+    "Shoppers switch to cheaper brands",
+    "Slow growth in staples"
+   ],
+   "etfs": [
+    "XLP",
+    "XLY"
+   ],
+   "examples": [
+    {
+     "ticker": "COST",
+     "bucket": "large",
+     "what": "warehouse stores"
+    },
+    {
+     "ticker": "WMT",
+     "bucket": "large",
+     "what": "largest US retailer"
+    },
+    {
+     "ticker": "KO",
+     "bucket": "large",
+     "what": "drinks"
+    },
+    {
+     "ticker": "HD",
+     "bucket": "large",
+     "what": "home improvement"
+    }
+   ],
+   "scout_questions": [
+    "Are shoppers spending more or trading down?",
+    "Any tariff or cost change?",
+    "What did retailers say about the next quarter?"
+   ],
+   "history": "calmer than the S&P 500. In the five years to Dec 2026, XLP fell as much as 18% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "real-estate",
+   "name": "Real estate",
+   "what": "Companies that own buildings and pay out most of their rent as dividends (REITs).",
+   "moves": [
+    "Interest rates",
+    "How full the buildings are",
+    "Demand for warehouses and data centers"
+   ],
+   "risks": [
+    "High debt makes rising rates painful",
+    "Some office and mall space may never refill",
+    "Dividends are often taxed as ordinary income in the US"
+   ],
+   "etfs": [
+    "VNQ",
+    "SCHH"
+   ],
+   "examples": [
+    {
+     "ticker": "PLD",
+     "bucket": "large",
+     "what": "warehouses"
+    },
+    {
+     "ticker": "EQIX",
+     "bucket": "large",
+     "what": "data centers"
+    },
+    {
+     "ticker": "O",
+     "bucket": "large",
+     "what": "shops on long leases"
+    },
+    {
+     "ticker": "AMT",
+     "bucket": "large",
+     "what": "phone towers"
+    }
+   ],
+   "scout_questions": [
+    "Did long-term interest rates move?",
+    "Are rents and occupancy rising or falling?",
+    "Any dividend cut or large refinancing?"
+   ],
+   "history": "about as bumpy as the S&P 500. In the five years to Dec 2026, VNQ fell as much as 39% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "robotics",
+   "name": "Robots & automation",
+   "what": "Factory robots, sensors and machines that do physical work.",
+   "moves": [
+    "Factory spending",
+    "Labor shortages and wages",
+    "Progress in AI for machines"
+   ],
+   "risks": [
+    "Orders drop fast in a slowdown",
+    "Young robot makers often lose money",
+    "Hype can run ahead of sales"
+   ],
+   "etfs": [
+    "BOTZ",
+    "ROBO"
+   ],
+   "examples": [
+    {
+     "ticker": "ROK",
+     "bucket": "large",
+     "what": "factory automation"
+    },
+    {
+     "ticker": "TER",
+     "bucket": "large",
+     "what": "chip testers and robot arms"
+    },
+    {
+     "ticker": "SYM",
+     "bucket": "small",
+     "what": "warehouse robots"
+    },
+    {
+     "ticker": "CGNX",
+     "bucket": "small",
+     "what": "machine vision"
+    }
+   ],
+   "scout_questions": [
+    "Are factory orders growing?",
+    "Any large customer rollout, with numbers?",
+    "Who raised money, and at what price?"
+   ],
+   "history": "bumpier than the S&P 500. In the five years to Dec 2026, BOTZ fell as much as 51% from a high (S&P 500 fund VOO: 25%)."
+  },
+  {
+   "id": "dividends",
+   "name": "Dividend payers",
+   "what": "Not an industry but a style: steady companies that pay shareholders regularly.",
+   "moves": [
+    "Interest rates: savings accounts compete with dividends",
+    "How safe the payout is compared with profits",
+    "Demand for calmer stocks in rough markets"
+   ],
+   "risks": [
+    "A very high yield often signals trouble",
+    "Can lag in strong growth markets",
+    "Dividends are taxed in a normal account"
+   ],
+   "etfs": [
+    "SCHD",
+    "VYM"
+   ],
+   "examples": [
+    {
+     "ticker": "PG",
+     "bucket": "large",
+     "what": "household brands"
+    },
+    {
+     "ticker": "PEP",
+     "bucket": "large",
+     "what": "drinks and snacks"
+    },
+    {
+     "ticker": "ABBV",
+     "bucket": "large",
+     "what": "medicines"
+    },
+    {
+     "ticker": "MCD",
+     "bucket": "large",
+     "what": "restaurants"
+    }
+   ],
+   "scout_questions": [
+    "Did anyone raise, freeze or cut a dividend?",
+    "Is the payout covered by cash flow?",
+    "How do yields compare with government bonds?"
+   ],
+   "history": "calmer than the S&P 500. In the five years to Dec 2026, SCHD fell as much as 19% from a high (S&P 500 fund VOO: 25%)."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# Everything personal stays on your computer: account, trades, plans, reports, notes.
+/trader/
+/plans/
+/reports/
+/news/
+/notes/
+/research/
+/Home.md
+/themes/custom.json
+/answers*.json
+/.claude/settings.local.json
+/.obsidian/
+.env
+__pycache__/
+*.pyc
+*.tmp

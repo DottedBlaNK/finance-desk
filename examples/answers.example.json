@@ -1,0 +1,19 @@
+{
+ "goal": "grow money over the long run",
+ "horizon": "over_10y",
+ "experience": "new",
+ "emergency_fund": true,
+ "style": "balanced",
+ "core": "us500",
+ "themes": ["healthcare", "ai-chips"],
+ "scout": {"mon": "healthcare", "wed": "ai-chips", "tue": "off", "thu": "off", "fri": "off"},
+ "account_size": 1000,
+ "cash": 700,
+ "positions": [{"ticker": "VOO", "shares": 0.5, "total_cost": 300, "bought": "2026-01-05", "bucket": "core"}],
+ "broker": "paper",
+ "paper": true,
+ "fractional": true,
+ "allow_options": false,
+ "blocked": [],
+ "sec_contact": ""
+}
